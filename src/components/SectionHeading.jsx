@@ -14,8 +14,8 @@ export default function SectionHeading({
         <div
           className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] ${
             dark
-              ? "border border-emerald-400/20 bg-emerald-400/10 text-emerald-300"
-              : "border border-emerald-200 bg-emerald-50 text-emerald-700"
+              ? "border border-cyan-400/20 bg-cyan-400/10 text-cyan-300"
+              : "border border-cyan-200 bg-cyan-50 text-cyan-700"
           }`}
         >
           <Sparkles size={14} />

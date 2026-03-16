@@ -22,7 +22,7 @@ export default function CTA() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
-          className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-emerald-600 to-emerald-500 px-8 py-10 text-white shadow-xl shadow-emerald-900/10 md:px-12 md:py-14"
+          className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-cyan-600 to-cyan-500 px-8 py-10 text-white shadow-xl shadow-cyan-900/10 md:px-12 md:py-14"
         >
           <div className="absolute right-0 top-0 h-56 w-56 rounded-full bg-white/10 blur-3xl" />
 
@@ -46,7 +46,7 @@ export default function CTA() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800"
               >
-                Chamar agora
+                Agendar avaliação
                 <ChevronRight size={18} className="ml-1" />
               </a>
 
@@ -54,7 +54,7 @@ export default function CTA() {
                 href="#contato"
                 className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15"
               >
-                Ver informações
+                Agendar consulta
               </a>
             </div>
           </div>

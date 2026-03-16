@@ -9,6 +9,8 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import TopBar from "./components/TopBar";
+import Team from "./components/Team";
+import FAQ from "./components/FAQ";
 
 export default function App() {
   return (
@@ -18,8 +20,10 @@ export default function App() {
       <Hero />
       <Services />
       <Structure />
+      <Team />
       <Gallery />
       <Testimonials />
+      <FAQ />
       <CTA />
       <Contact />
       <Footer />

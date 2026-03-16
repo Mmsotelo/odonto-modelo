@@ -32,9 +32,9 @@ export default function Navbar() {
               href={whatsappLink}
               target="_blank"
               rel="noreferrer"
-              className="hidden sm:inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700"
+              className="hidden sm:inline-flex items-center justify-center rounded-full bg-cyan-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-cyan-700"
             >
-              Chamar no whatsapp
+              Agendar avaliação
             </a>
 
             <button
@@ -61,7 +61,7 @@ export default function Navbar() {
                   href={whatsappLink}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-2 inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white"
+                  className="mt-2 inline-flex items-center justify-center rounded-full bg-cyan-600 px-5 py-3 text-sm font-semibold text-white"
                 >
                   Chamar no WhatsApp
                 </a>

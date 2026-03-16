@@ -7,7 +7,7 @@ export default function TopBar() {
   if (!topBar) return null;
 
   return (
-    <div className="bg-emerald-600 text-white overflow-hidden">
+    <div className="bg-cyan-600 text-white overflow-hidden">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-center px-4 py-3 sm:px-6 lg:px-8">
         <motion.p
           initial={{ opacity: 0, x: 36 }}

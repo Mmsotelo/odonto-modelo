@@ -15,7 +15,7 @@ export default function Gallery() {
   const gallery = currentVariant.gallery;
   const gallerySection = currentVariant.gallerySection;
   return (
-    <section id="galeria" className="bg-emerald-50/50 py-24">
+    <section id="galeria" className="bg-cyan-50/50 py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={fadeUp}

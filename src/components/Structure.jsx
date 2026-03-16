@@ -38,7 +38,7 @@ export default function Structure() {
             <div className="mt-8 space-y-4">
               {structureData.highlights.map((item) => (
                 <div key={item} className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/10 text-emerald-300">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/10 text-cyan-300">
                     <Check size={18} />
                   </div>
                   <p className="text-base text-white/85">{item}</p>
@@ -50,7 +50,7 @@ export default function Structure() {
               href={whatsappLink}
               target="_blank"
               rel="noreferrer"
-              className="mt-8 inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-400"
+              className="mt-8 inline-flex items-center justify-center rounded-full bg-cyan-500 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-cyan-400"
             >
               Pedir informações
             </a>
@@ -71,7 +71,7 @@ export default function Structure() {
                   key={card.title}
                   className="h-full rounded-[24px] border border-white/10 bg-white/5 p-6 backdrop-blur"
                 >
-                  <Icon className="text-emerald-300" size={24} />
+                  <Icon className="text-cyan-300" size={24} />
                   <h3 className="mt-4 min-h-[52px] text-xl font-semibold">
                     {card.title}
                   </h3>

@@ -1,30 +1,29 @@
 import { variants } from "../data/variants";
 
-export const activeVariant = "classicPetShop";
-// outras opções:
-// "racaoBanho"
-// "classicPetShop"
+export const activeVariant = "esteticaImplantes";
+//"clinicaGeral"
+//"esteticaImplantes"
 
-const baseWhatsappNumber = "5518996627977";
+const baseWhatsappNumber = "5511999999999";
 
 export const currentVariant = variants[activeVariant];
 
 export const theme = {
-  brandName: currentVariant.theme.brandName,
+  brandName: "Clínica OdontoCare",
   whatsappNumber: baseWhatsappNumber,
-  whatsappText: currentVariant.theme.whatsappText,
-  instagram: currentVariant.theme.instagram,
-  address: currentVariant.theme.address,
-  hours: currentVariant.theme.hours,
+  whatsappText: "Olá! Gostaria de agendar uma avaliação odontológica.",
+  instagram: "@odontocare.exemplo",
+  address: "Rua Exemplo, 123 — Centro — Sua Cidade",
+  hours: "Segunda a sexta, das 8h às 18h",
 
   colors: {
     pageBg: "bg-[#fcfcfa]",
     text: "text-slate-900",
-    primary: "bg-emerald-600",
-    primaryHover: "hover:bg-emerald-700",
-    primarySoft: "bg-emerald-50",
-    primaryText: "text-emerald-600",
-    dark: "bg-slate-900",
+    primary: "bg-sky-600",
+    primaryHover: "hover:bg-sky-700",
+    primarySoft: "bg-sky-50",
+    primaryText: "text-sky-600",
+    dark: "bg-slate-950",
     darkTextSoft: "text-white/70",
   },
 };

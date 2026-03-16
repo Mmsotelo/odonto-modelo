@@ -45,7 +45,7 @@ export default function Services() {
                 transition={{ delay: index * 0.05 }}
                 className="group flex h-full flex-col rounded-[28px] border border-black/5 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5"
               >
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 transition group-hover:bg-emerald-600 group-hover:text-white">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600 transition group-hover:bg-cyan-600 group-hover:text-white">
                   <Icon size={24} />
                 </div>
 

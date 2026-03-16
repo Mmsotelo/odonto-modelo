@@ -34,7 +34,7 @@ export default function Contact() {
 
             <div className="mt-8 space-y-6 text-slate-700">
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
                   <MapPin size={20} />
                 </div>
                 <div>
@@ -44,7 +44,7 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
                   <Clock3 size={20} />
                 </div>
                 <div>
@@ -54,7 +54,7 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
                   <Phone size={20} />
                 </div>
                 <div>
@@ -63,7 +63,7 @@ export default function Contact() {
                     href={whatsappLink}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-1 inline-block text-slate-600 transition hover:text-emerald-700"
+                    className="mt-1 inline-block text-slate-600 transition hover:text-cyan-700"
                   >
                     {theme.whatsappNumber}
                   </a>
@@ -71,14 +71,14 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
                   <Instagram size={20} />
                 </div>
                 <div>
                   <p className="font-semibold text-slate-900">Instagram</p>
                   <a
                     href="#"
-                    className="mt-1 inline-block text-slate-600 transition hover:text-emerald-700"
+                    className="mt-1 inline-block text-slate-600 transition hover:text-cyan-700"
                   >
                     {theme.instagram}
                   </a>
@@ -96,7 +96,7 @@ export default function Contact() {
           >
             <div className="flex min-h-[320px] h-full items-center justify-center rounded-[24px] bg-[linear-gradient(135deg,#ecfdf5,#f8fafc,#ecfeff)] p-8 text-center sm:min-h-[420px]">
               <div className="max-w-md">
-                <MapPin className="mx-auto text-emerald-600" size={34} />
+                <MapPin className="mx-auto text-cyan-600" size={34} />
                 <h3 className="mt-4 text-2xl font-bold text-slate-900">
                   {contactData.mapTitle}
                 </h3>
