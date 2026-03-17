@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { currentVariant } from "../config/theme";
+import PropTypes from "prop-types";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -15,19 +16,19 @@ const fadeUp = {
 
 function FAQItem({ item, isOpen, onClick }) {
   return (
-    <div className="rounded-[24px] border border-black/5 bg-white shadow-sm">
+    <div className="rounded-[24px] border border-white/10 bg-white/[0.03] shadow-sm">
       <button
         type="button"
         onClick={onClick}
         className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
       >
-        <span className="text-base font-semibold text-slate-900 md:text-lg">
+        <span className="text-base font-semibold text-white md:text-lg">
           {item.question}
         </span>
 
         <ChevronDown
           size={20}
-          className={`shrink-0 text-slate-500 transition-transform ${
+          className={`shrink-0 text-white/60 transition-transform ${
             isOpen ? "rotate-180" : ""
           }`}
         />
@@ -35,7 +36,7 @@ function FAQItem({ item, isOpen, onClick }) {
 
       {isOpen && (
         <div className="px-6 pb-6">
-          <p className="leading-relaxed text-slate-600">{item.answer}</p>
+          <p className="leading-relaxed text-white/70">{item.answer}</p>
         </div>
       )}
     </div>
@@ -50,7 +51,7 @@ export default function FAQ() {
   if (!faqSection || !faq?.length) return null;
 
   return (
-    <section id="faq" className="bg-slate-50 py-20 md:py-24">
+    <section id="faq" className="bg-[#081120] py-20 text-white md:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={fadeUp}
@@ -63,6 +64,7 @@ export default function FAQ() {
             title={faqSection.title}
             text={faqSection.text}
             width="max-w-4xl"
+            dark
           />
         </motion.div>
 
@@ -79,9 +81,7 @@ export default function FAQ() {
               <FAQItem
                 item={item}
                 isOpen={openIndex === index}
-                onClick={() =>
-                  setOpenIndex(openIndex === index ? -1 : index)
-                }
+                onClick={() => setOpenIndex(openIndex === index ? -1 : index)}
               />
             </motion.div>
           ))}
@@ -89,4 +89,13 @@ export default function FAQ() {
       </div>
     </section>
   );
+  
 }
+FAQItem.propTypes = {
+  item: PropTypes.shape({
+    question: PropTypes.string.isRequired,
+    answer: PropTypes.string.isRequired,
+  }).isRequired,
+  isOpen: PropTypes.bool.isRequired,
+  onClick: PropTypes.func.isRequired,
+};

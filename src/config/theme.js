@@ -1,31 +1,33 @@
 import { variants } from "../data/variants";
 
-export const activeVariant = "esteticaImplantes";
-//"clinicaGeral"
-//"esteticaImplantes"
+export const activeVariant = "advocaciaEmpresarial";
+// "advocaciaEmpresarial"
+// "advocaciaPrevidenciaria"
+// "contabilidadePremium"
 
-const baseWhatsappNumber = "5511999999999";
+const baseWhatsappNumber = "5517991234567"; // Substitua pelo número de telefone real, no formato internacional (código do país + número)
 
 export const currentVariant = variants[activeVariant];
 
 export const theme = {
-  brandName: "Clínica OdontoCare",
-  whatsappNumber: baseWhatsappNumber,
-  whatsappText: "Olá! Gostaria de agendar uma avaliação odontológica.",
-  instagram: "@odontocare.exemplo",
-  address: "Rua Exemplo, 123 — Centro — Sua Cidade",
-  hours: "Segunda a sexta, das 8h às 18h",
-
-  colors: {
-    pageBg: "bg-[#fcfcfa]",
-    text: "text-slate-900",
-    primary: "bg-sky-600",
-    primaryHover: "hover:bg-sky-700",
-    primarySoft: "bg-sky-50",
-    primaryText: "text-sky-600",
-    dark: "bg-slate-950",
-    darkTextSoft: "text-white/70",
-  },
+  brandName: currentVariant.theme?.brandName ?? "Advogados Associados",
+  whatsappNumber: currentVariant.theme?.whatsappNumber ?? baseWhatsappNumber,
+  whatsappText:
+    currentVariant.theme?.whatsappText ??
+    "Olá! Gostaria de agendar um atendimento jurídico.",
+  instagram: currentVariant.theme?.instagram ?? "@almeidacosta.adv",
+  instagramUrl:
+    currentVariant.theme?.instagramUrl ?? "https://instagram.com/",
+  facebook:
+    currentVariant.theme?.facebook ?? "https://facebook.com/",
+  linkedin:
+    currentVariant.theme?.linkedin ?? "https://linkedin.com/",
+  telegram:
+    currentVariant.theme?.telegram ?? "https://t.me/",
+  address:
+    currentVariant.theme?.address ?? "Rua Marechal Deodoro da Fonseca, 123 — Centro — São José do Rio Preto — SP",
+  hours:
+    currentVariant.theme?.hours ?? "Segunda a sexta, das 8h às 18h",
 };
 
 export const whatsappLink = `https://wa.me/${theme.whatsappNumber}?text=${encodeURIComponent(

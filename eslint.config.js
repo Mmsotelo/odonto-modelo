@@ -32,6 +32,7 @@ export default [
       "no-unused-vars": ["warn", { argsIgnorePattern: "^_" }],
       "react/react-in-jsx-scope": "off",
       "react/jsx-uses-react": "off",
+      "react/prop-types": "off",
       "react-refresh/only-export-components": [
         "warn",
         { allowConstantExport: true },

@@ -1,382 +1,168 @@
-import { Smile, Sparkles, ShieldCheck, HeartPulse } from "lucide-react";
+import { Briefcase, Users, FileText, Landmark } from "lucide-react";
 
 export const variants = {
-  clinicaGeral: {
+  advocaciaEmpresarial: {
     theme: {
-      brandName: "Clínica OdontoCare",
-      whatsappText: "Olá! Gostaria de agendar uma avaliação odontológica.",
-      instagram: "@odontocare.exemplo",
-      address: "Rua Exemplo, 123 — Centro — Sua Cidade",
+      brandName: "Advogados Associados",
+      whatsappText: "Olá! Gostaria de agendar um atendimento jurídico.",
+      instagram: "@advogados.adv",
+      address: "Rua Marechal Deodoro da Fonseca, 123 — Centro — São José do Rio Preto — SP",
       hours: "Segunda a sexta, das 8h às 18h",
+      colors: {
+        pageBg: "bg-[#0b1020]",
+        text: "text-white",
+        primary: "bg-amber-600",
+        primaryHover: "hover:bg-amber-700",
+        primarySoft: "bg-amber-500/10",
+        primaryText: "text-amber-400",
+        dark: "bg-[#060b16]",
+        darkTextSoft: "text-white/70",
+      },
     },
 
     topBar: {
-      text: "Agende sua avaliação odontológica pelo WhatsApp.",
+      text: "Atendimento jurídico com agendamento rápido pelo WhatsApp.",
     },
 
     heroLayout: {
       showStats: true,
-      showStars: true,
+      textWidth: "max-w-3xl",
     },
 
     hero: {
-      badge: "Atendimento odontológico com agendamento fácil",
-      title: "Cuidado profissional para a saúde e estética do seu sorriso.",
+      badge: "Atendimento jurídico com estratégia e seriedade",
+      title: "Orientação jurídica clara para decisões que exigem segurança.",
       description:
-        "Clínica odontológica com ambiente moderno, atendimento humanizado e agendamento simples pelo WhatsApp.",
-      image:
-        "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=80",
-      imageTitle:
-        "Ambiente profissional para transmitir confiança desde a primeira visita.",
-      imageText:
-        "Estrutura moderna, atendimento humanizado e foco em cuidado real com o paciente.",
+        "Escritório de advocacia com atendimento responsável, análise técnica e acompanhamento próximo para pessoas e empresas.",
     },
 
     stats: [
-      { value: "Avaliação completa", label: "com orientação profissional" },
-      { value: "Atendimento moderno", label: "em ambiente confortável" },
-      { value: "Contato rápido", label: "direto no WhatsApp" },
+      { value: "Atendimento", label: "claro e objetivo" },
+      { value: "Análise", label: "técnica do caso" },
+      { value: "Atuação", label: "responsável e estratégica" },
     ],
 
     servicesSection: {
-      badge: "Tratamentos",
-      title: "Serviços odontológicos para prevenção, saúde e estética.",
-      text: "Uma estrutura pensada para apresentar os principais tratamentos de forma clara e profissional.",
+      badge: "Áreas de atuação",
+      title: "Atuação jurídica com análise técnica e condução responsável",
+      text: "O escritório oferece atendimento jurídico em áreas estratégicas, com foco em orientação clara, avaliação cuidadosa do caso e acompanhamento próximo.",
     },
 
     services: [
       {
-        icon: Smile,
-        title: "Limpeza e prevenção",
-        text: "Acompanhamento regular para manter a saúde bucal em dia.",
+        icon: Briefcase,
+        title: "Direito Empresarial",
+        text: "Orientação jurídica para empresas, contratos, estrutura societária e prevenção de riscos no ambiente de negócios.",
       },
       {
-        icon: Sparkles,
-        title: "Clareamento dental",
-        text: "Procedimentos voltados para estética e melhoria do sorriso.",
+        icon: Users,
+        title: "Direito de Família",
+        text: "Atuação em questões familiares com seriedade, discrição e atenção aos impactos jurídicos e pessoais envolvidos.",
       },
       {
-        icon: ShieldCheck,
-        title: "Restaurações",
-        text: "Tratamentos restauradores com segurança e materiais adequados.",
+        icon: FileText,
+        title: "Direito Civil",
+        text: "Análise e condução de demandas cíveis com foco em segurança jurídica, estratégia e defesa adequada dos interesses do cliente.",
       },
       {
-        icon: HeartPulse,
-        title: "Avaliação clínica",
-        text: "Diagnóstico profissional e orientação personalizada para cada caso.",
+        icon: Landmark,
+        title: "Direito Previdenciário",
+        text: "Atendimento para benefícios, revisões e orientações previdenciárias com análise técnica e acompanhamento individualizado.",
       },
     ],
 
     structure: {
-      title: "Confiança começa na forma como a clínica se apresenta.",
-      text: "Uma boa presença digital ajuda o paciente a perceber organização, profissionalismo e segurança antes mesmo do primeiro contato.",
+      title: "Atendimento jurídico com clareza, estratégia e responsabilidade",
+      text: "Cada caso exige análise técnica, comunicação objetiva e condução cuidadosa. O escritório atua com foco em orientação segura e acompanhamento próximo em todas as etapas.",
       highlights: [
-        "Ambiente organizado",
-        "Atendimento profissional",
-        "Agendamento simples",
-        "Contato rápido no WhatsApp",
+        "Atendimento personalizado para cada situação",
+        "Análise técnica com visão estratégica",
+        "Comunicação clara durante todo o processo",
+        "Sigilo, responsabilidade e seriedade profissional",
       ],
       cards: [
         {
-          title: "Ambiente acolhedor",
-          text: "A apresentação da clínica transmite conforto, higiene e profissionalismo.",
+          title: "Atuação estratégica",
+          text: "Cada caso é avaliado com critério para definir a abordagem jurídica mais adequada ao contexto do cliente.",
         },
         {
-          title: "Contato fácil",
-          text: "O paciente precisa conseguir tirar dúvidas e agendar sem complicação.",
+          title: "Atendimento próximo",
+          text: "Orientação direta e comunicação objetiva para reduzir dúvidas e dar segurança na tomada de decisão.",
         },
         {
-          title: "Mais confiança",
-          text: "Um site bem estruturado ajuda a clínica a parecer mais séria e preparada.",
+          title: "Agilidade e organização",
+          text: "Fluxo de atendimento estruturado para garantir mais previsibilidade e acompanhamento adequado do caso.",
         },
         {
-          title: "Imagem profissional",
-          text: "Layout limpo e moderno melhora a percepção do atendimento prestado.",
+          title: "Compromisso profissional",
+          text: "Condução responsável, com atenção aos detalhes, sigilo e seriedade em cada etapa do atendimento.",
         },
       ],
     },
 
-    gallerySection: {
-      badge: "Estrutura",
-      title: "Conheça o ambiente da clínica.",
-      text: "Imagens ajudam a transmitir limpeza, organização e confiança.",
-    },
-
-    gallery: [
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80",
-    ],
-
     testimonialsSection: {
       badge: "Depoimentos",
-      title: "O que nossos pacientes dizem",
-      text: "Comentários simples e reais ajudam a transmitir segurança no atendimento.",
+      title: "Percepções de clientes sobre o atendimento do escritório",
+      text: "Relatos ajudam a transmitir clareza, confiança e seriedade na condução de cada caso.",
     },
 
     testimonials: [
       {
         name: "Fernanda R.",
-        text: "Fui muito bem atendida e me senti segura durante todo o processo",
+        text: "Recebi um atendimento claro, objetivo e cuidadoso desde o primeiro contato.",
       },
       {
         name: "Ricardo M.",
-        text: "Clínica organizada, atendimento claro e equipe muito cuidadosa",
+        text: "O escritório passou segurança na análise do caso e conduziu tudo com seriedade.",
       },
       {
         name: "Juliana S.",
-        text: "Consegui agendar rápido e tive uma ótima experiência na consulta",
-      },
-    ],
-
-    teamSection: {
-      badge: "Equipe",
-      title: "Atendimento profissional com foco em confiança e clareza.",
-      text: "Apresentar o responsável pela clínica ajuda o paciente a perceber autoridade e segurança.",
-    },
-
-    team: {
-      name: "Dra. Mariana Almeida",
-      role: "Cirurgiã-Dentista",
-      registration: "CRO 00000",
-      description:
-        "Atendimento voltado para prevenção, estética e cuidado individualizado, com foco em conforto e clareza em cada etapa da consulta.",
-      image:
-        "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=80",
-    },
-
-    faqSection: {
-      badge: "Dúvidas frequentes",
-      title: "Informações importantes antes da consulta.",
-      text: "Perguntas simples ajudam o paciente a entender o atendimento e reduzem atrito no contato.",
-    },
-
-    faq: [
-      {
-        question: "Precisa agendar antes?",
-        answer:
-          "Sim. O ideal é entrar em contato pelo WhatsApp para verificar horários disponíveis e organizar seu atendimento.",
-      },
-      {
-        question: "Quais tratamentos a clínica realiza?",
-        answer:
-          "A clínica pode apresentar aqui seus principais atendimentos, como avaliação, limpeza, clareamento, restaurações e outros procedimentos.",
-      },
-      {
-        question: "Como funciona a primeira avaliação?",
-        answer:
-          "Na avaliação inicial, o profissional entende sua necessidade, analisa o caso e orienta sobre o melhor caminho de tratamento.",
-      },
-      {
-        question: "Onde a clínica está localizada?",
-        answer:
-          "A localização completa fica na seção de contato, junto com horário de atendimento e WhatsApp.",
-      },
-    ],
-
-    cta: {
-      badge: "Agendamento",
-      title: "Agende sua avaliação odontológica.",
-      text: "Entre em contato pelo WhatsApp e escolha o melhor horário para sua consulta.",
-    },
-
-    contact: {
-      title: "Informações da clínica",
-      text: "Esse bloco precisa passar sensação de negócio real, acessível e confiável.",
-      mapTitle: "Localização da clínica",
-      mapText:
-        "Depois você troca esse bloco por mapa real ou embed do Google Maps.",
-    },
-  },
-
-  esteticaImplantes: {
-    theme: {
-      brandName: "Odonto Prime",
-      whatsappText:
-        "Olá! Gostaria de agendar uma avaliação para estética dental ou implantes.",
-      instagram: "@odontoprime.exemplo",
-      address: "Rua Exemplo, 123 — Centro — Sua Cidade",
-      hours: "Segunda a sexta, das 8h às 18h",
-    },
-
-    topBar: {
-      text: "Estética dental e implantes com agendamento fácil pelo WhatsApp.",
-    },
-
-    heroLayout: {
-      showStats: false,
-      showStars: false,
-    },
-
-    hero: {
-      badge: "Implantes e estética dental",
-      title: "Recupere a confiança no seu sorriso com tratamentos modernos.",
-      description:
-        "Clínica odontológica focada em estética dental e implantes, com planejamento cuidadoso, tecnologia atual e atendimento profissional.",
-      image:
-        "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=80",
-      imageTitle: "Ambiente moderno e atendimento profissional.",
-      imageText:
-        "Estrutura preparada para oferecer segurança, conforto e resultados estéticos naturais.",
-    },
-
-    stats: [
-      { value: "Implantes dentários", label: "planejamento e avaliação" },
-      { value: "Estética do sorriso", label: "procedimentos modernos" },
-      { value: "Agendamento rápido", label: "direto pelo WhatsApp" },
-    ],
-
-    servicesSection: {
-      badge: "Tratamentos",
-      title: "Soluções modernas para saúde e estética do sorriso.",
-      text: "Procedimentos pensados para melhorar função, aparência e confiança ao sorrir.",
-    },
-
-    services: [
-      {
-        icon: ShieldCheck,
-        title: "Implantes dentários",
-        text: "Recupere função e estética com planejamento seguro e tecnologia atual.",
-      },
-      {
-        icon: Sparkles,
-        title: "Clareamento dental",
-        text: "Procedimento voltado para melhorar a aparência e luminosidade do sorriso.",
-      },
-      {
-        icon: Smile,
-        title: "Estética do sorriso",
-        text: "Tratamentos voltados para harmonia e naturalidade do sorriso.",
-      },
-      {
-        icon: HeartPulse,
-        title: "Avaliação personalizada",
-        text: "Análise cuidadosa para indicar o melhor caminho para seu caso.",
-      },
-    ],
-
-    structure: {
-      title: "Confiança começa antes mesmo da consulta.",
-      text: "Quando a clínica transmite organização, clareza e profissionalismo, o paciente se sente mais seguro para iniciar o tratamento.",
-      highlights: [
-        "Atendimento profissional",
-        "Ambiente moderno",
-        "Avaliação clara e objetiva",
-        "Contato rápido pelo WhatsApp",
-      ],
-      cards: [
-        {
-          title: "Percepção de qualidade",
-          text: "Um site mais refinado ajuda a clínica a transmitir valor e profissionalismo.",
-        },
-        {
-          title: "Contato sem atrito",
-          text: "Pacientes querem clareza e um caminho simples para agendar avaliação.",
-        },
-        {
-          title: "Imagem premium",
-          text: "Design mais limpo e elegante combina melhor com procedimentos estéticos.",
-        },
-        {
-          title: "Mais confiança",
-          text: "Boa apresentação digital melhora a percepção antes do primeiro atendimento.",
-        },
-      ],
-    },
-
-    teamSection: {
-      badge: "Especialista",
-      title: "Autoridade e confiança no atendimento.",
-      text: "Apresentar o profissional responsável fortalece a percepção de segurança e experiência.",
-    },
-
-    team: {
-      name: "Dr. Rafael Martins",
-      role: "Cirurgião-Dentista",
-      registration: "CRO 00000",
-      description:
-        "Atendimento com foco em estética dental, implantes e reabilitação oral, unindo planejamento cuidadoso, clareza e conforto para o paciente.",
-      image:
-        "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1200&q=80",
-    },
-
-    gallerySection: {
-      badge: "Clínica",
-      title: "Um ambiente que transmite tecnologia, cuidado e confiança.",
-      text: "Imagens da estrutura ajudam a clínica a parecer mais séria, moderna e preparada.",
-    },
-
-    gallery: [
-      "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80",
-    ],
-
-    testimonialsSection: {
-      badge: "Depoimentos",
-      title: "Experiências que reforçam confiança.",
-      text: "Comentários curtos e realistas ajudam a clínica a transmitir credibilidade.",
-    },
-
-    testimonials: [
-      {
-        name: "Patrícia A.",
-        text: "Atendimento muito profissional, clínica moderna e explicação clara em todas as etapas.",
-      },
-      {
-        name: "Eduardo L.",
-        text: "Gostei muito da organização e da segurança transmitida na avaliação.",
-      },
-      {
-        name: "Camila R.",
-        text: "A experiência foi excelente. Ambiente bonito, atendimento cuidadoso e processo bem explicado.",
+        text: "A comunicação foi muito boa durante todo o processo e isso trouxe mais confiança na decisão.",
       },
     ],
 
     faqSection: {
       badge: "Dúvidas frequentes",
-      title: "Informações importantes antes de agendar.",
-      text: "Perguntas simples ajudam o paciente a entender o atendimento e reduzem objeções.",
+      title: "Informações importantes antes do atendimento.",
+      text: "Perguntas frequentes ajudam a esclarecer o funcionamento do escritório e reduzem atrito no primeiro contato.",
     },
 
     faq: [
       {
-        question: "Precisa agendar a avaliação antes?",
+        question: "Preciso agendar antes do atendimento?",
         answer:
-          "Sim. O ideal é entrar em contato pelo WhatsApp para verificar horários disponíveis e organizar o atendimento.",
+          "Sim. O ideal é entrar em contato pelo WhatsApp para verificar disponibilidade e organizar o melhor horário para o atendimento.",
       },
       {
-        question: "A clínica atende implantes e estética dental?",
+        question: "O escritório atende presencialmente e online?",
         answer:
-          "Essa versão do site foi estruturada justamente para destacar tratamentos de implantes, clareamento e estética do sorriso.",
+          "Isso pode variar conforme o tipo de demanda e a forma de atendimento adotada pelo escritório. O primeiro contato permite orientar o formato mais adequado.",
       },
       {
-        question: "Como funciona a primeira avaliação?",
+        question: "Quais documentos devo separar para a primeira análise?",
         answer:
-          "Na avaliação inicial, o profissional analisa seu caso, entende sua necessidade e orienta sobre o melhor plano de tratamento.",
+          "Os documentos dependem do tipo de caso. No primeiro atendimento, o escritório orienta quais informações são importantes para uma avaliação inicial mais precisa.",
       },
       {
-        question: "Onde a clínica está localizada?",
+        question: "Como saber se meu caso tem viabilidade?",
         answer:
-          "A localização completa fica na seção de contato, junto com horário de atendimento e WhatsApp.",
+          "A análise inicial serve justamente para entender o contexto, avaliar os elementos disponíveis e indicar o caminho jurídico mais adequado para a situação.",
       },
     ],
 
     cta: {
-      badge: "Avaliação odontológica",
+      badge: "Atendimento jurídico",
       title:
-        "Agende sua avaliação e descubra o melhor tratamento para seu sorriso.",
-      text: "Entre em contato pelo WhatsApp e escolha o melhor horário para conversar com a clínica.",
+        "Converse com o escritório e entenda o melhor caminho para o seu caso.",
+      text: "Agende um atendimento para receber orientação jurídica com clareza, responsabilidade e análise técnica adequada à sua situação.",
     },
 
     contact: {
-      title: "Informações da clínica",
-      text: "Esse bloco precisa passar sensação de negócio real, acessível e confiável.",
-      mapTitle: "Localização da clínica",
-      mapText:
-        "Depois você troca esse bloco por mapa real ou embed do Google Maps.",
+      title: "Informações para contato",
+      text: "Conheça nossas redes spciais",
+      mapTitle: "Localização do escritório",
+      mapEmbedUrl:
+        "https://www.google.com/maps?q=Rua+Marechal+Deodoro+da+Fonseca,+123,+Centro,+São+José+do+Rio+Preto,+SP&output=embed",
     },
   },
 };
